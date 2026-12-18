@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/contact.vcf",
+      "destination": "/api/contact"
+    }
+  ]
+}
