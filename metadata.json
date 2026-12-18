@@ -1,0 +1,6 @@
+{
+  "name": "Mahfujul Islam — Digital NFC Card",
+  "description": "Mobile-first digital NFC business card and link-in-bio experience with live editing, dynamic SVG QR code, and vCard contact export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
